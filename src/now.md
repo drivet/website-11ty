@@ -1,5 +1,5 @@
 ---
-modified: 2025-10-14T08:38:03-04:00
+modified: 2026-12-14T21:14:00-05:00
 permalink: "{{ page.filePathStem }}.html"
 layout: "page.njk"
 title: Now
@@ -15,7 +15,7 @@ on social media.
 So, currently, my life looks roughly like this, in approximate order of stuff most likely to change:
 
 * Playing Witcher 3
-* Reading Rendez Vous With Rama by Arthur C. Clarke.
+* Reading Crossing the Wine Dark Sea by Emily Wilson.
 * Working as a senior software developer at Unity Technologies, doing mostly data
 and billing related tasks.  The languages I use most often in my job at
 the moment are Go, Typescript, JavaScript, Python and SQL.
