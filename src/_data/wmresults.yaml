@@ -1894,4 +1894,8 @@ results:
     'https://brid.gy/publish/mastodon?bridgy_omit_link=maybe':
       status_code: 201
       location: 'https://indieweb.social/@desmondrivet/117252299400021108'
+  2026/12/13/changing-your-mind:
+    'https://brid.gy/publish/mastodon?bridgy_omit_link=maybe':
+      status_code: 201
+      location: 'https://indieweb.social/@desmondrivet/117782246556909564'
 site_url: 'https://desmondrivet.com'
