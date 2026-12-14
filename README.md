@@ -1,7 +1,7 @@
 # website-11ty
 
 My personal website and blog, implemented with
-[Eleventy](https://www.11ty.dev/).
+[Eleventy][1].
 
 ## Posting
 
@@ -12,7 +12,7 @@ looks like this:
 
 > date: 2025-01-19T19:35:39-05:00
 
-Different kinds of [posts](https://indieweb.org/posts) are supported:
+Different kinds of [posts][2] are supported:
 
  * **Article**: Front matter must include a title.  Cannot be a like, photo,
    reply, etc.  This is basically the default titled post type.
@@ -37,16 +37,16 @@ webmentions I've ever sent out in a giant yaml file
 (src/_data/wmresults.yaml).  Each time my site is deployed, I load the main
 RSS feed and pick out the permalinks that do not appear in the wmresults
 file.  I assume these permalinks are "new" and scrape them for URLs to ping,
-using a [little utility](https://www.npmjs.com/package/send-all-webmentions
-I wrote.  I save the results back into the wmresults file.
+using a [little utility][3] I wrote.  I save the results
+back into the wmresults file.
 
 ## Syndication
 
-Syndication services are provided via [bridgy](https://brid.gy/).  You
+Syndication services are provided via [bridgy][4].  You
 syndicate a post to your social media account by sending a webmention to the
 bridgy service.  I'm not totally sure how the post is authorized, but in
 the case of mastodon I assume it has something to do with the fact that my
-website is verified on my [profile](https://indieweb.social/@desmondrivet).
+website is verified on my [profile][5].
 
 Bridgy extends the webmention protocol by adding a Location header to the
 result, which I save in the wmresults file.  This location is the URL of the
@@ -66,9 +66,9 @@ header, and create a link to the external post, with an appropriate icon.
 
 ## Receiving Webmentions
 
-I basically do [what Max Bock does](https://mxb.dev/blog/using-webmentions-on-static-sites/).
+I basically do [what Max Bock does][6].
 
-I use [webmention.io](https://webmention.io/) for this.  I download my
+I use [webmention.io][7] for this.  I download my
 entire webmention list and stash it in the cache directory.  With every
 build I merge the remote contents into the local ones and splice the results
 onto each relevant post.
@@ -95,8 +95,7 @@ themselves paginated.
 
 The process is a bit complicated since Eleventy doesn't support the
 pagination of tag pages out of the box.  See `configs/collections.json` for
-some insight into how it's done.  I wrote a [blog
-entry](https://desmondrivet.com/2022/03/23/eleventy-pagination.html) on
+some insight into how it's done.  I wrote a [blog entry][8] on
 this.
 
 ## Archives
@@ -104,3 +103,12 @@ this.
 Archives are supported, and are implemented as a sort of special case of
 tagging.  I "tag" each post with a "year" and "year/month" label, which I
 then use to render the archive pages.
+
+[1]: https://www.11ty.dev/
+[2]: https://indieweb.org/posts
+[3]: https://www.npmjs.com/package/send-all-webmentions
+[4]: https://brid.gy/
+[5]: https://indieweb.social/@desmondrivet
+[6]: https://mxb.dev/blog/using-webmentions-on-static-sites/
+[7]: https://webmention.io/
+[8]: https://desmondrivet.com/2022/03/23/eleventy-pagination.html
