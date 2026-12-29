@@ -1,0 +1,17 @@
+_id: cd564330-037b-11f2-8b91-a570cf8075d9
+commentingon: /2026/03/28/indieweb-albums
+name: Junwei
+email: 673af97080564e436d8ae4abca923bf9
+message: >-
+  Your distinction between the blog as a chronological "soapbox" (frequent
+  Micropub/Quill phone snaps) and curated travel albums as a "display case"
+  captures why static site generators get awkward once an Eleventy gallery
+  crosses 700-1,000 camera photos. Keeping album manifests as lightweight JSON
+  data files in 11ty while generating responsive WebP/AVIF derivatives off-repo
+  keeps build times flat. When mixing older low-res phone shots alongside
+  standalone camera frames in a curated album, running a clean 4x spatial pass
+  before WebP export also helps match visual density without over-sharpening
+  noise. (Disclosure: I work on VideoEnhancer — our free no-login [4x browser
+  image upscaler](https://videoenhancer.app/image-upscaler) preps older phone
+  photos for web galleries).
+date: 1798544066
